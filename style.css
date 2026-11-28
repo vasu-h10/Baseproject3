@@ -1,0 +1,200 @@
+
+/* GLOBAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.notification {
+    position: relative;
+    font-size: 25px;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+
+    background: red;
+    color: white;
+    font-size: 12px;
+
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.description {
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+/* BLOCK */
+
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+}
+
+.section h2 {
+    margin-bottom: 15px;
+}
+
+.block-box {
+    display: block;
+    background: #2563eb;
+    color: white;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+/* INLINE */
+
+.inline-box {
+    display: inline;
+    background: #0d9488;
+    color: white;
+    padding: 8px;
+}
+
+/* INLINE-BLOCK */
+
+.inline-block-box {
+    display: inline-block;
+    background: #7c3aed;
+    color: white;
+
+    width: 100px;
+    height: 55px;
+
+    text-align: center;
+    padding-top: 18px;
+    margin: 3px;
+}
+
+/* VISIBILITY */
+
+.visible-box {
+    background: #16a34a;
+    color: white;
+    padding: 12px;
+    margin-bottom: 5px;
+}
+
+.hidden-box {
+    visibility: hidden;
+    background: red;
+    padding: 12px;
+    margin-bottom: 5px;
+}
+
+/* RELATIVE AND ABSOLUTE */
+
+.parent-box {
+    position: relative;
+    background: #dbeafe;
+    height: 150px;
+    padding: 15px;
+    border: 2px solid #2563eb;
+}
+
+.child-box {
+    position: absolute;
+    top: 45px;
+    right: 15px;
+
+    background: #dc2626;
+    color: white;
+    padding: 15px;
+}
+
+/* Z-INDEX */
+
+.stack-area {
+    position: relative;
+    height: 150px;
+}
+
+.card-one {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+
+    width: 180px;
+    height: 100px;
+
+    background: #2563eb;
+    color: white;
+    padding: 15px;
+
+    z-index: 1;
+}
+
+.card-two {
+    position: absolute;
+    top: 40px;
+    left: 90px;
+
+    width: 180px;
+    height: 100px;
+
+    background: #dc2626;
+    color: white;
+    padding: 15px;
+
+    z-index: 2;
+}
+
+/* FIXED CHAT BUTTON */
+
+.chat-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background: #16a34a;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+    padding: 15px 20px;
+    font-size: 14px;
+}
